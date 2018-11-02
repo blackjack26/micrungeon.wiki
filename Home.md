@@ -1,10 +1,12 @@
 # Ideas
 
 - Word game, have to combine words together to create a "hybrid" word
+
 - Parallel light & dark worlds that interact with each other
   - Toggle between worlds
   - Platformer or RPG
 
+- Dungeon crawler but rooms mini games
 - Tactics game but combat is resolved with a WarioWare style mini game
   - WarioWare is probably a good reference point for several ideas
 
