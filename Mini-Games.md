@@ -1,4 +1,4 @@
-# Mini Game Idea
+# Mini Game Ideas
 
 ## Dodgeball
 
