@@ -38,6 +38,8 @@ An apple will fall from a tree, the player must move the character underneath th
 
 **Text**: "Enlighten!"
 
+**Controls**: `Left` `Right`
+
 **Time**: N/A
 
 **Level Descriptions:**
