@@ -4,26 +4,26 @@
 The player has to move back and forth or jump to dodge the wrenches thrown at them. If they get hit they lose.
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
-|:---- |:--------:|:----:|:---- |:------------ |:-------- |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Dodge!"_ | `Left` `Right` `Jump` | - | 1 wrench | 2 wrenches | 3 wrenches |
 
 ## Charge Me Up
 A hand holding a charger slowly moves upwards towards the bottom of a phone. The player moves the hand left or right to align the charger with the phone port. If they miss the port they lose.
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
-|:---- |:--------:|:----:|:---- |:------------ |:-------- |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Plug!"_ | `Left` `Right` | 4 seconds | Hand moves linearly | Hand moves faster | The phone also moves left and right |
 
 ## Newton's Apple
 An apple will fall from a tree, the player must move the character underneath the apple to be hit on the head. If they miss, they lose.
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
-|:---- |:--------:|:----:|:---- |:------------ |:-------- |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Enlighten!"_ | `Left` `Right` | - | One apple | One apple, slight breeze | One apple, inverse controls |
 
 ## Party Popper
 The player has to try to blow up the balloon as quickly as possible and pop it before time runs out.
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
-|:---- |:--------:|:----:|:---- |:------------ |:-------- |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
 |  _"Pop!"_ | `Interact` | 5 seconds | Normal balloon | Bigger balloon | Even bigger balloon |
