@@ -10,9 +10,9 @@ The player has to move back and forth or jump to dodge the wrenches thrown at th
 
 **Time**: N/A
 
-**Level Descriptions:**
+**Difficulty**:
 
-| Level 1 | Level 2 | Level 3 |
+| Easy | Intermediate | Advanced |
 |:-- |:-- |:-- |
 | 1 wrench | 2 wrenches | 3 wrenches |
 
@@ -26,9 +26,9 @@ A hand holding a charger slowly moves upwards towards the bottom of a phone. The
 
 **Time**: 4 seconds
 
-**Level Descriptions:**
+**Difficulty**:
 
-| Level 1 | Level 2 | Level 3 |
+| Easy | Intermediate | Advanced |
 |:-- |:-- |:-- |
 | Hand moves linearly | Hand moves faster | The phone also moves left and right |
 
@@ -42,8 +42,8 @@ An apple will fall from a tree, the player must move the character underneath th
 
 **Time**: N/A
 
-**Level Descriptions:**
+**Difficulty**:
 
-| Level 1 | Level 2 | Level 3 |
+| Easy | Intermediate | Advanced |
 |:-- |:-- |:-- |
 | One apple | One apple, slight breeze | One apple, screen flipped over y = x (inverse controls) |
