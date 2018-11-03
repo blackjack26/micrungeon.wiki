@@ -83,3 +83,10 @@ The player must diffuse the bomb before the time runs out by cutting the red wir
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Defuse!"_ | `Left` `Right` `Interact` | 4 sec | Wires easily visible | Wires grayscale after 0.5s | Wires turn grayscale then shuffle |
+
+## Street Runner
+The player runs down a street and has to jump over cars or duck underneath them. The player loses if they get hit by a car.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Run!"_ | `Jump` | - | Car comes at any speed | Car can change speed | Car can jump right before player |
