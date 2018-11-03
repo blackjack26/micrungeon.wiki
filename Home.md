@@ -1,3 +1,20 @@
+# Best Idea
+
+Dungeon crawler. Each room has 1 or more enemies
+
+**Combat Sequence**:
+1. Player selects the enemy to attack
+2. A random mini game is presented to the player
+    - Each enemy has their own set of mini games to challenge the player
+3. Mini game is completed
+    - If player wins, enemy is damaged. If all enemies are dead, go to step 5, else go to step 1
+    - If player loses, enemy takes no damage
+4. Each enemy attacks player
+    - If player is dead, game over
+    - Otherwise, go to step 1
+5. Room is unlocked, possible item drop. Player can move on
+
+
 # Ideas
 
 - Word game, have to combine words together to create a "hybrid" word
