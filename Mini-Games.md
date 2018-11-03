@@ -55,3 +55,10 @@ The player must count all of the chickens on the screen within the given amount 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Count!"_ | `Left` `Right` | _See Difficulty_ | 5 sec | 4 sec | 3 sec |
+
+## Broken Ladder
+The player must hit a baseball after it has been pitched.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Swing!"_ | `Interact` | - | Fast ball | Fast / Slow ball | Ball can disappear |
