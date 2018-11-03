@@ -62,3 +62,10 @@ The player must hit a baseball after it has been pitched.
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Swing!"_ | `Interact` | - | Fast ball | Fast / Slow ball | Ball can disappear |
+
+## Field Goal
+The player must kick a field goal using a strength bar on the side of the screen. The player must land the strength bar in the red zone (no pun intended).
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Kick!"_ | `Interact` | - | 3 red bars | 2 red bars | 1 red bar |
