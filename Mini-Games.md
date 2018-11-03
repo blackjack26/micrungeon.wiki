@@ -27,3 +27,10 @@ The player has to try to blow up the balloon as quickly as possible and pop it b
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 |  _"Pop!"_ | `Interact` | 5 sec | Normal balloon | Bigger balloon | Even bigger balloon |
+
+## Dance Dance
+The player has to do the arrow combination displayed before the time runs out
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Dance!"_ | `Left` `Right` `Up` `Down` | 3 sec | 4 arrows | 5 arrows | 5 arrows + other |
