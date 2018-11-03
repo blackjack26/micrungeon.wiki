@@ -8,11 +8,11 @@ The player has to move back and forth or jump to dodge the wrenches thrown at th
 | _"Dodge!"_ | `Left` `Right` `Jump` | - | 1 wrench | 2 wrenches | 3 wrenches |
 
 ## Charge Me Up
-A hand holding a charger slowly moves upwards towards the bottom of a phone. The player moves the hand left or right to align the charger with the phone port. If they miss the port they lose.
+A hand holding a charger slowly moves upwards towards the bottom of a phone. The player moves the phone left or right to align the phone port with the charger. If they miss the port they lose.
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
-| _"Plug!"_ | `Left` `Right` | 4 sec | Hand moves linearly | Hand moves faster | The phone also moves left and right |
+| _"Plug!"_ | `Left` `Right` | 4 sec | Hand moves linearly | Hand moves faster and randomly | Hand stops and goes backwards as well |
 
 ## Newton's Apple
 An apple will fall from a tree, the player must move the character underneath the apple to be hit on the head. If they miss, they lose.
@@ -34,3 +34,10 @@ The player has to do the arrow combination displayed before the time runs out
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Dance!"_ | `Left` `Right` `Up` `Down` | 3 sec | 4 arrows | 5 arrows | 5 arrows + other |
+
+## Trust Fall
+The player has to catch the person falling backwards off of a ledge.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Trust!"_ | `Left` `Right` | - | Person just falls | _Same as Easy_ | Eagle catches person, then drops them |
