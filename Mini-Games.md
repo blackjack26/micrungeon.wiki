@@ -47,4 +47,11 @@ A cross-hair moves across the screen, the player must hit `interact` when a buck
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
-| _"Aim!"_ | `Interact` | N/A | Slow movement | Faster movement | Buck is occasionally a dollar |
+| _"Aim!"_ | `Interact` | - | Slow movement | Faster movement | Buck is occasionally a dollar |
+
+## Recounting Chickens
+The player must count all of the chickens on the screen within the given amount of time. Left = +1, Right = -1
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Count!"_ | `Left` `Right` | _See Difficulty_ | 5 sec | 4 sec | 3 sec |
