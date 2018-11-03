@@ -31,3 +31,17 @@ A hand holding a charger slowly moves upwards towards the bottom of a phone. The
 | Level 1 | Level 2 | Level 3 |
 |:-- |:-- |:-- |
 | Hand moves linearly | Hand moves faster | The phone also moves left and right |
+
+## Newton's Apple
+
+An apple will fall from a tree, the player must move the character underneath the apple to be hit on the head. If they miss, they lose.
+
+**Text**: "Enlighten!"
+
+**Time**: N/A
+
+**Level Descriptions:**
+
+| Level 1 | Level 2 | Level 3 |
+|:-- |:-- |:-- |
+| One apple | One apple, slight breeze | One apple, screen flipped over y = x (inverse controls) |
