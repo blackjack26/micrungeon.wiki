@@ -90,3 +90,10 @@ The player runs down a street and has to jump over cars or duck underneath them.
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Run!"_ | `Jump` | - | Car comes at any speed | Car can change speed | Car can jump right before player |
+
+## Bongo Says
+A pattern will be played on a bongo and the player has to repeat the pattern once it is finished.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Repeat!"_ | `Left` `Right` | - | Short pattern | Longer pattern | Fast-Long pattern |
