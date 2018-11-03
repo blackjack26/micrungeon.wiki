@@ -76,3 +76,10 @@ A spotlight moves around on the screen and the player has to be in the spotlight
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Entertain!"_ | `Left` `Right` `Up` `Down` | 4 sec | Slow movement | Faster movement | Light avoids player |
+
+## Cut the Wire
+The player must diffuse the bomb before the time runs out by cutting the red wire.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Defuse!"_ | `Left` `Right` `Interact` | 4 sec | Wires easily visible | Wires shaking | Wires turn grayscale then shuffle |
