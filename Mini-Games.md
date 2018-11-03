@@ -41,3 +41,10 @@ The player has to catch the person falling backwards off of a ledge.
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Trust!"_ | `Left` `Right` | - | Person just falls | _Same as Easy_ | Eagle catches person, then drops them |
+
+## Buck Shot
+A cross-hair moves across the screen, the player must hit `interact` when a buck is in the view of the cross-hair. If they miss, they lose.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Aim!"_ | `Interact` | N/A | Slow movement | Faster movement | Buck is occasionally a dollar |
