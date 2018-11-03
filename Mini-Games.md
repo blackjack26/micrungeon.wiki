@@ -69,3 +69,10 @@ The player must kick a field goal using a strength bar on the side of the screen
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Kick!"_ | `Interact` | - | 3 red bars | 2 red bars | 1 red bar |
+
+## In the Spotlight
+A spotlight moves around on the screen and the player has to be in the spotlight when the time runs out.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Entertain!"_ | `Left` `Right` `Up` `Down` | 4 sec | Slow movement | Faster movement | Light avoids player |
