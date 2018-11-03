@@ -12,7 +12,7 @@ A hand holding a charger slowly moves upwards towards the bottom of a phone. The
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
-| _"Plug!"_ | `Left` `Right` | 4 seconds | Hand moves linearly | Hand moves faster | The phone also moves left and right |
+| _"Plug!"_ | `Left` `Right` | 4 sec | Hand moves linearly | Hand moves faster | The phone also moves left and right |
 
 ## Newton's Apple
 An apple will fall from a tree, the player must move the character underneath the apple to be hit on the head. If they miss, they lose.
@@ -26,4 +26,4 @@ The player has to try to blow up the balloon as quickly as possible and pop it b
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
-|  _"Pop!"_ | `Interact` | 5 seconds | Normal balloon | Bigger balloon | Even bigger balloon |
+|  _"Pop!"_ | `Interact` | 5 sec | Normal balloon | Bigger balloon | Even bigger balloon |
