@@ -1,4 +1,4 @@
-# Mini Game Ideas
+The following are each a mini game idea. The _Text_ column is the message displayed to the user before the game starts. The difficulties are variations on the same mini game, but increasingly harder.
 
 ## Dodgeball
 The player has to move back and forth or jump to dodge the wrenches thrown at them. If they get hit they lose.
