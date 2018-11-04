@@ -97,3 +97,10 @@ A pattern will be played on a bongo and the player has to repeat the pattern onc
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Repeat!"_ | `Left` `Right` | - | Short pattern | Longer pattern | Fast-Long pattern |
+
+## Act Natural
+The player is surrounded by many penguins waddling. The player has to waddle left / right to mimic exactly what the other penguins are doing. If the player doesn't blend in, they lose.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Waddle!"_ | `Left` `Right` | 5 sec | Slow waddle | Fast waddle | Inconsistent waddle |
