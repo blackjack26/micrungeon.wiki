@@ -49,3 +49,17 @@ export default class Reaction extends MiniGame {
   }
 }
 ```
+
+## 2. Add Mini Game to `index.js`
+
+In the `src/minigames/index.js` file, import your new class and then add it to the export object at the bottom. This provides easy access to all mini games.
+
+```es6
+// ... (other modules)
+import Reaction from './Reaction';
+
+export {
+  // ... (other modules)
+  Reaction
+};
+
