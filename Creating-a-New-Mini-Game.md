@@ -7,7 +7,7 @@ This wiki page explains the process to create a new mini game to add it to the m
 In the `src/minigames` directory, create a new JavaScript file for your mini game. This example will be called `Reaction`.
 
 ```es6
-// src/minigames/Reaction.js
+/* src/minigames/Reaction.js */
 import { MiniGame } from './MiniGame';
 
 export default class Reaction extends MiniGame {
@@ -55,6 +55,7 @@ export default class Reaction extends MiniGame {
 In the `src/minigames/index.js` file, import your new class and then add it to the export object at the bottom. This provides easy access to all mini games.
 
 ```es6
+/* src/minigames/index.js */
 // ... (other modules)
 import Reaction from './Reaction';
 
@@ -69,6 +70,7 @@ export {
 In the `src/scenes/GameScene.js` file, import your new class, and then add the scene to the `GameScene` in the `preload()` function.
 
 ```es6
+/* src/scenes/GameScene.js */
 import {
   // ... (other modules)
   Reaction
@@ -90,6 +92,7 @@ export default class GameScene extends Phaser.Scene {
 To start the mini game from the game scene, call the `playMinigame()` function.
 
 ```es6
+/* src/scenes/GameScene.js */
 this.playMinigame( 'Reaction', Difficulty.ADVANCED );
 ```
 
@@ -100,6 +103,7 @@ This will pause the game and launch the mini game. The game will be paused until
 If the mini game requires keyboard bindings, they can easily be mapped to an object by calling the `KeyBinding.createKeys()` function in the `create()` method of the mini game. Currently only `left` `right` `up` `down` and `interact` are mapped.
 
 ```es6
+/* src/minigames/Reaction.js */
 import KeyBinding from '../util/KeyBinding';
 
 export default class Reaction extends MiniGame {
@@ -114,6 +118,7 @@ export default class Reaction extends MiniGame {
 With the output stored in `this.keys`, the keys can be accessed in the update methods to game user input. For example, we want to get when the user hits the `up` key once the mini game has started.
 
 ```es6
+/* src/minigames/Reaction.js */
 export default class Reaction extends MiniGame {
 
   updateMiniGame( time, delta ) {
@@ -130,6 +135,7 @@ export default class Reaction extends MiniGame {
 To add win or lose logic to your mini game, within your mini game class call the `win()` and `lose()` functions when appropriate. By default, if the time limit is reached, the `lose()` function will automatically be called. In our example game, we want to add the `win()` function when the player hits the `up` key.
 
 ```es6
+/* src/minigames/Reaction.js */
 if ( this.keys.up.isDown ) {
   this.win();
 }
@@ -138,6 +144,7 @@ if ( this.keys.up.isDown ) {
 If we wanted the player to lose if the `left` key was pressed, we could add the following:
 
 ```es6
+/* src/minigames/Reaction.js */
 if ( this.keys.left.isDown ) {
   this.lose();
 }
