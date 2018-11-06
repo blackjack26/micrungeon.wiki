@@ -112,4 +112,11 @@ The player must find and shoot a target while looking down a sniper sight before
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Snipe!"_ | `Left` `Right` `Up` `Down` `Interact` | 4 sec | Stationary target | Slow target | Fast target |
 
+## Egg Beater
+The player has to mash a button a certain number of times to beat eggs and make scrambled eggs.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Beat!"_ | `Interact` | 3 sec | 10 presses | 15 presses | 20 presses |
+
 ## 
