@@ -117,6 +117,6 @@ The player has to mash a button a certain number of times to beat eggs and make 
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
-| _"Beat!"_ | `Interact` | 3 sec | 10 presses | 15 presses | 20 presses |
+| _"Beat!"_ | `Interact` | 3 sec | 5 presses | 7 presses | 10 presses |
 
 ## 
