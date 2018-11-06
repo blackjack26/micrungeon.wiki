@@ -12,11 +12,40 @@ import { MiniGame } from './MiniGame';
 
 export default class Reaction extends MiniGame {
   constructor() {
-    super( 'Reaction' );
+    super( 'Reaction' ); // pass in the scene key (how to reference the scene)
     this.name = 'Reaction';
     this.description = 'A sample mini game';
     this.text = 'React!';
     this.duration = 1000; // time limit in ms, -1 is no limit
+  }
+
+  /**
+   * Called when the mini game scene is launched
+   */
+  create( data ) {
+    super.create( data );
+  }
+
+  /**
+   * Called right before the mini game clock starts counting down.
+   * Helpful for resetting variables
+   */
+  startGame() {
+    super.startGame();
+  }
+
+  /**
+   * The main update loop for the mini game
+   */
+  updateMiniGame( time, delta ) {
+
+  }
+
+  /**
+   * Called when the mini game is completed (won / lost)
+   */
+  reset() {
+    super.reset();
   }
 }
 ```
