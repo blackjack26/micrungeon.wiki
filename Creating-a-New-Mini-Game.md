@@ -62,4 +62,35 @@ export {
   // ... (other modules)
   Reaction
 };
+```
 
+## 3. Add Mini Game to `GameScene.js`
+
+In the `src/scenes/GameScene.js` file, import your new class, and then add the scene to the `GameScene` in the `preload()` function.
+
+```es6
+import {
+  // ... (other modules)
+  Reaction
+} from '../minigames';
+
+// ...
+export default class GameScene extends Phaser.Scene {
+  // ...
+  preload() {
+    // ... (other mini games)
+    this.scene.add( 'Reaction', Reaction );
+  }
+  // ...
+}
+```
+
+## 4. Launch the Mini Game
+
+To start the mini game from the game scene, call the `playMinigame()` function.
+
+```es6
+this.playMinigame( 'Reaction', Difficulty.ADVANCED );
+```
+
+This will pause the game and launch the mini game. The game will be paused until the mini game is completed.
