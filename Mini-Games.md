@@ -105,4 +105,11 @@ The player is surrounded by many penguins waddling. The player has to waddle lef
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
 | _"Waddle!"_ | `Left` `Right` | 5 sec | Slow waddle | Fast waddle | Inconsistent waddle |
 
+## Sharpshooter
+The player must find and shoot a target while looking down a sniper sight before the time runs out.
+
+| Text | Controls | Time | Easy | Intermediate | Advanced |
+|:---- |:-------- |:----:|:---- |:------------ |:-------- |
+| _"Snipe!"_ | `Left` `Right` `Up` `Down` `Interact` | 4 sec | Stationary target | Slow target | Fast target |
+
 ## 
