@@ -94,3 +94,51 @@ this.playMinigame( 'Reaction', Difficulty.ADVANCED );
 ```
 
 This will pause the game and launch the mini game. The game will be paused until the mini game is completed.
+
+## 5. Add Keyboard Bindings to Mini Game
+
+If the mini game requires keyboard bindings, they can easily be mapped to an object by calling the `KeyBinding.createKeys()` function in the `create()` method of the mini game. Currently only `left` `right` `up` `down` and `interact` are mapped.
+
+```es6
+import KeyBinding from '../util/KeyBinding';
+
+export default class Reaction extends MiniGame {
+
+  create() {
+    this.keys = KeyBinding.createKeys( this, [ 'up', 'left' ] );
+  }
+
+}
+```
+
+With the output stored in `this.keys`, the keys can be accessed in the update methods to game user input. For example, we want to get when the user hits the `up` key once the mini game has started.
+
+```es6
+export default class Reaction extends MiniGame {
+
+  updateMiniGame( time, delta ) {
+    if ( this.keys.up.isDown ) {
+      // do something
+    }
+  }
+
+}
+```
+
+## 6. Adding Win / Lose Logic
+
+To add win or lose logic to your mini game, within your mini game class call the `win()` and `lose()` functions when appropriate. By default, if the time limit is reached, the `lose()` function will automatically be called. In our example game, we want to add the `win()` function when the player hits the `up` key.
+
+```es6
+if ( this.keys.up.isDown ) {
+  this.win();
+}
+```
+
+If we wanted the player to lose if the `left` key was pressed, we could add the following:
+
+```es6
+if ( this.keys.left.isDown ) {
+  this.lose();
+}
+```
