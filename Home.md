@@ -1,3 +1,9 @@
+# Helpful Links
+
+### [Mini Games 🎮](https://github.com/blackjack26/goff18/wiki/Mini-Games)
+
+### [Creating a new mini game](https://github.com/blackjack26/goff18/wiki/Creating-a-New-Mini-Game)
+
 # Best Idea
 
 Dungeon crawler. Each room has 1 or more enemies
