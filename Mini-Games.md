@@ -33,7 +33,7 @@ The player has to do the arrow combination displayed before the time runs out
 
 | Text | Controls | Time | Easy | Intermediate | Advanced |
 |:---- |:-------- |:----:|:---- |:------------ |:-------- |
-| _"Dance!"_ | `Left` `Right` `Up` `Down` | 3 sec | 4 arrows | 5 arrows | 5 arrows + other |
+| _"Dance!"_ | `Left` `Right` `Up` `Down` | 3 sec | 4 arrows | 5 arrows | 6 arrows reversed |
 
 ## Trust Fall
 The player has to catch the person falling backwards off of a ledge.
