@@ -4,4 +4,4 @@ The game is a turn-based dungeon crawler where combat effectiveness is determine
 
 ## Combat Flow
 
-![](https://raw.githubusercontent.com/blackjack26/goff18/develop/documentation/CombatFlow.png)
+![Combat Flow Image](https://raw.githubusercontent.com/blackjack26/goff18/develop/documentation/CombatFlow.png)
