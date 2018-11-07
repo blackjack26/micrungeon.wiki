@@ -1,5 +1,7 @@
 # Helpful Links
 
+### [About](https://github.com/blackjack26/goff18/wiki/About)
+
 ### [Mini Games 🎮](https://github.com/blackjack26/goff18/wiki/Mini-Games)
 
 ### [Creating a new mini game](https://github.com/blackjack26/goff18/wiki/Creating-a-New-Mini-Game)
