@@ -124,5 +124,6 @@ create() {
 In your entity's class, call the `play()` method with the name of your animation you created in [step 5](#5-add-animations-to-the-scene).
 
 ```es6
+// src/entity/MyEntity.js
 this.anims.play( 'sample' );
 ```
