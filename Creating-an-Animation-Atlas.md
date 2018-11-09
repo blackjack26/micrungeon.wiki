@@ -101,3 +101,28 @@ function createAnimations( scene ) {
 | `animKey` | string | | | The key that the animation will be associated with |
 | `frameKey` | string | | | The key that describes the filename in the JSON |
 | `atlasKey` | string | | | The key that describes the loaded Atlas |
+
+## 6. Add Atlas to Entity
+
+When you create your entity and add it to the scene, reference the `<atlas-key>` you named in [step 4](#4-load-the-atlas).
+
+```es6
+// src/scenesGameScene.js
+create() {
+  // ...
+  const ent = new SampleEntity( {
+    scene: this,
+    key: '<atlas-key>',
+    x: 0,
+    y: 0
+  } );
+}
+```
+
+## 7. Play the Animation
+
+In your entity's class, call the `play()` method with the name of your animation you created in [step 5](#5-add-animations-to-the-scene).
+
+```es6
+this.anims.play( 'sample' );
+```
