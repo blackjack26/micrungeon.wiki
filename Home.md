@@ -11,7 +11,7 @@ A collection of all of the mini games found or planned to be in the game.
 ### [Creating a new mini game ➕](https://github.com/blackjack26/goff18/wiki/Creating-a-New-Mini-Game)
 A how-to tutorial in developing the code for a mini game to be added to the game.
 
-### [Creating an Animation Atlas ➕](https://github.com/blackjack26/micrungeon/wiki/Creating-an-Animation-Atlas)
+### [Creating an animation atlas ➕](https://github.com/blackjack26/micrungeon/wiki/Creating-an-Animation-Atlas)
 A how-to tutorial in developing an animation atlas to be added to your entity.
 
 ### [Characters 🤺](https://github.com/blackjack26/goff18/wiki/Characters)
