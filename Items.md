@@ -1,0 +1,4 @@
+| Name | Description |
+|:---- |:--- |
+| Health Injection | This is a health booster that can only be used when the player has health below their maximum health. If the player's health is already full, the player is injured (what a twisted society we live in) | \
+| Time Lapse | Slows down the timer in the mini game that is currently being played. Can only be used once. | \
