@@ -5,3 +5,4 @@
 | Super Mushroom | Makes the player's avatar in the current microgame larger. Cooldown: 3 rooms. | \
 | Vorpal Sword | 5% chance that winning a microgame will instantly kill a non-boss enemy. Graphically. Passive item. | \
 | Golden Egg | Changes the current game into [Egg Beater](https://github.com/blackjack26/goff18/wiki/Mini-Games#egg-beater). Cooldown: 2 rooms. | \
+| Mini Mushroom | Makes the player's avatar in the current microgame smaller. Cooldown: 3 rooms. | \
