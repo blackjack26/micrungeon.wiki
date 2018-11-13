@@ -11,3 +11,4 @@ There are several ways to get items: `Battle Drop` `Item Room`. There might not 
 | Golden Egg | Item Room | 15% | Changes the current game into [Egg Beater](https://github.com/blackjack26/goff18/wiki/Mini-Games#egg-beater). Cooldown: 2 rooms. | \
 | Mini Mushroom | Item Room | 25% | Makes the player's avatar in the current microgame smaller. Cooldown: 3 rooms. | \
 | Gambler's Chip | Item Room | 18% | Makes current game harder, but deals additional damage if the player wins. Cooldown: 2 rooms. **Does not work if game is already at maximum level** | \
+| Crowd Pleaser | Battle Drop | 5% | Player attack is multiplied by the number of enemies still alive. | \
