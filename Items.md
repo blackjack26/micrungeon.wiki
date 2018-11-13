@@ -1,3 +1,7 @@
+There are several ways to get items: `Battle Drop` `Item Room`. There might not always be an item drop after a battle. Which items drop are based on the item `Chance`. Item rooms will always have an item. The item in that room is random and based on the item's `Chance`. *There cannot be two rooms with the same item on the same floor in the dungeon.*
+
+## Item List
+
 | Name | Discovery | Chance | Description |
 |:---- |:--- |:---:|:--- |
 | Health Injection | Battle Drop | 60% | This is a health booster that can only be used when the player has health below their maximum health. If the player's health is already full, the player is injured (what a twisted society we live in) | \
