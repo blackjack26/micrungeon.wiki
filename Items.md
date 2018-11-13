@@ -1,4 +1,4 @@
-| Name | Discovery | Probability | Description |
+| Name | Discovery | Chance | Description |
 |:---- |:--- |:--- |:--- |
 | Health Injection | Battle Drop | 60% | This is a health booster that can only be used when the player has health below their maximum health. If the player's health is already full, the player is injured (what a twisted society we live in) | \
 | Time Lapse | Battle Drop | 10% | Slows down the timer in the mini game that is currently being played. Can only be used once. | \
