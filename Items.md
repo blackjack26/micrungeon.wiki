@@ -3,3 +3,4 @@
 | Health Injection | This is a health booster that can only be used when the player has health below their maximum health. If the player's health is already full, the player is injured (what a twisted society we live in) | \
 | Time Lapse | Slows down the timer in the mini game that is currently being played. Can only be used once. | \
 | Super Mushroom | Makes the player's avatar in the current microgame larger. Cooldown: 3 rooms. | \
+| Vorpal Sword | 10% chance that winning a microgame will instantly kill a non-boss enemy. Graphically. Passive. | \
