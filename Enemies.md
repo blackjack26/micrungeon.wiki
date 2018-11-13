@@ -13,3 +13,11 @@ He's not what you think he is. Runs a tight ship in the mine, and you don't want
 **Health -** `5`
 
 **Associated Mini Games -** [Buck Shot](https://github.com/blackjack26/goff18/wiki/Mini-Games#buck-shot), [Sharpshooter](https://github.com/blackjack26/goff18/wiki/Mini-Games#sharpshooter), [Bongo Says](https://github.com/blackjack26/goff18/wiki/Mini-Games#bongo-says), *more...*
+
+## Greedy Goblin
+
+Just a simple businessman seeking new ventures with whatever he can find in the dungeon. Ain't nobody's gonna cut into his profits!
+
+**Health -** `4`
+
+**Associated Mini Games -** [Charge Me Up](https://github.com/blackjack26/goff18/wiki/Mini-Games#charge-me-up), [Party Popper](https://github.com/blackjack26/goff18/wiki/Mini-Games#party-popper), [Recounting Chickens](https://github.com/blackjack26/goff18/wiki/Mini-Games#recounting-chickens), *more...*
