@@ -6,7 +6,7 @@ These are the items that can be used at any time; both during a battle or while 
 | Name | Discovery | Chance | Description |
 |:---- |:--- |:---:|:--- |
 | Health Injection | Battle Drop | 60% | This is a health booster that can only be used when the player has health below their maximum health. If the player's health is already full, the player is injured (what a twisted society we live in) | \
-| Bug Spray | Battle Drop | 15% | If used in the dungeon, battle rooms have no enemies (wears off in 3 rooms). If used in battle, the battle ends (one time use). | \
+| Bug Spray | Battle Drop | 15% | If used in the dungeon, battle rooms have no enemies (wears off in 3 rooms). If used in battle, the battle ends (one time use). **Excludes boss fights** | \
 
 ## Battle Items
 This type of item can only be used during combat but does not affect how a mini game is played.
