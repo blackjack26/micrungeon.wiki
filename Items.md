@@ -6,6 +6,7 @@ These are the items that can be used at any time; both during a battle or while 
 | Name | Discovery | Chance | Description |
 |:---- |:--- |:---:|:--- |
 | Health Injection | Battle Drop | 60% | This is a health booster that can only be used when the player has health below their maximum health. If the player's health is already full, the player is injured (what a twisted society we live in) | \
+| Bug Spray | Battle Drop | 15% | If used in the dungeon, battle rooms have no enemies - wears off in 3 rooms. If used in battle, the battle ends - one time use. | \
 
 ## Battle Items
 This type of item can only be used during combat but does not affect how a mini game is played.
@@ -30,4 +31,4 @@ These items are always on and have some sort of effect on the player's actions t
 
 | Name | Discovery | Chance | Description |
 |:---- |:--- |:---:|:--- |
-| Vorpal Sword | Item Room | 8% | 5% chance that winning a microgame will instantly kill a non-boss enemy. Graphically. Passive item. | \
+| Vorpal Sword | Item Room | 8% | 5% chance that winning a microgame will instantly kill a non-boss enemy. Graphically. | \
