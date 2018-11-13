@@ -6,4 +6,4 @@
 | Vorpal Sword | 5% chance that winning a microgame will instantly kill a non-boss enemy. Graphically. Passive item. | \
 | Golden Egg | Changes the current game into [Egg Beater](https://github.com/blackjack26/goff18/wiki/Mini-Games#egg-beater). Cooldown: 2 rooms. | \
 | Mini Mushroom | Makes the player's avatar in the current microgame smaller. Cooldown: 3 rooms. | \
-| Gambler's Chip | Makes current game harder, but deals additional damage if the player wins. Cooldown: 2 rooms. | \
+| Gambler's Chip | Makes current game harder, but deals additional damage if the player wins. Cooldown: 2 rooms. **Does not work if game is already at maximum level** | \
