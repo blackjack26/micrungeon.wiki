@@ -69,4 +69,4 @@ static drop( x, y, scene ) {
 }
 ```
 
-The `num` is a number between 0 and 100 (exclusive). Picking the range 50-65, is %15 of the random range, thus a %15 of dropping.
+The `num` is a number between 0 and 100 (exclusive). Picking the range 50-65, is 15% of the random range, thus a 15% of dropping.
