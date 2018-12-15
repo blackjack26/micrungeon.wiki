@@ -38,7 +38,43 @@ The `config` object passed into the `use()` function has the following attribute
 
 Not all of these have to be used, but they are available for use. More can be added.
 
-## 4. Add Item Use Logic
+## 4. Add Item `use()` Logic
+In the `use()` function created above, add the logic that will be executed when the player selects the item from their inventory.
+
+In this case, there are two contexts in which the item can be used, in battle, and while exploring. If used in battle, the `config.battle` object will be non-null, otherwise it will be.
+
+For the in-battle logic, we will slay all enemies in the room and display a message.
+```es6
+import Message from '../../scenes/elements/Message';
+
+export default class BugSpray extends Item {
+  // ... (other code)
+  use( config ) {
+    if ( config.battle != null ) {
+      Message.status( 'The bug spray knocked out the enemies', config.scene );
+      config.battle.slayAll();
+    }
+  }
+}
+```
+
+Then for the exploring logic, we will prevent enemy spawning for 3 rooms by creating a room cooloff. After 3 rooms have been entered, enemy spawning will be enabled again. Also a message will be displayed to the player.
+```es6
+use( config ) {
+  // ... (other code)
+  else if ( config.scene ) {
+    Message.status( 'Bug spray has been applied', config.scene );
+    config.scene.preventSpawn = true;
+    config.sene.roomCooloffs[ 'bug_spray' ] = {
+      remaining: 3, // number of rooms until callback() is executed
+      callback: () => { // function executed after remaining rooms is 0
+        config.scene.preventSpawn = false;
+        Message.status( 'The bug spray has worn off', config.scene );
+      }
+    };
+  }
+}
+```
 
 ## 5. Add Item to `index.js`
 In the `src/entity/items/index.js` file, import your new class and then add it to the export object at the bottom. This provides easy access to all items.
