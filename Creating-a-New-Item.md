@@ -7,7 +7,20 @@ Create a 18x18 image (16x16 with 2px of padding) of the item. Create a directory
 ## 2. Create a Normal Image for the Item 
 Create another 18x18 normal image of the item. See [https://en.wikipedia.org/wiki/Normal_mapping](https://en.wikipedia.org/wiki/Normal_mapping) for information about normal mapping. Save the image in the save folder created before with the same filename except with `_n` after the filename. Our file will be stored as `assets/items/bug_spray/bug_spray_n.png`.
 
-## 3. Create Item Class
+## 3. Load Images into the Game
+In the `BootScene.js` file, load in the images just created, using the same naming conventions as above (`bug_spray`).
+```es6
+/* src/scenes/BootScene.js */
+export default class BootScene extends Phaser.Scene {
+  // ... (other code)
+  loadItems() {
+    // ... (other items)
+    this.loadItem( 'bug_spray' );
+  }
+}
+```
+
+## 4. Create Item Class
 In the `src/entity/items` directory, create a new JavaScript file for your item. This example will be called `BugSpray`.
 
 ```es6
@@ -38,7 +51,7 @@ The `config` object passed into the `use()` function has the following attribute
 
 Not all of these have to be used, but they are available for use. More can be added.
 
-## 4. Add Item `use()` Logic
+## 5. Add Item `use()` Logic
 In the `use()` function created above, add the logic that will be executed when the player selects the item from their inventory.
 
 In this case, there are two contexts in which the item can be used, in battle, and while exploring. If used in battle, the `config.battle` object will be non-null, otherwise it will be.
@@ -76,7 +89,7 @@ use( config ) {
 }
 ```
 
-## 5. Add Item to `index.js`
+## 6. Add Item to `index.js`
 In the `src/entity/items/index.js` file, import your new class and then add it to the export object at the bottom. This provides easy access to all items.
 
 ```es6
@@ -92,7 +105,7 @@ export {
 };
 ```
 
-## 6. Make Item Drop in Battle
+## 7. Make Item Drop in Battle
 If the item will be dropped after defeating an enemy, add it to the `BattleDrop.js` class.
 
 ```es6
