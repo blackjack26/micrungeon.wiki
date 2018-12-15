@@ -32,4 +32,18 @@ The `config` object passed into the `use()` function has the following attribute
 
 Not all of these have to be used, but they are available for use. More can be added.
 
-## 2. 
+## 2. Add Item to `index.js`
+In the `src/entity/items/index.js` file, import your new class and then add it to the export object at the bottom. This provides easy access to all items.
+
+```es6
+/* src/entity/items/index.js */
+// ... (other modules)
+import BugSpray from './BugSpray';
+
+const items = { /* other modules */, BugSpray };
+
+export {
+  // ... (other modules)
+  BugSpray
+};
+```
