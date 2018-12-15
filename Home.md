@@ -21,6 +21,9 @@ A collection of items found within the dungeon during gameplay.
 
 ## Developer Help
 
+### [Creating a new item ➕](https://github.com/blackjack26/micrungeon/wiki/Creating-a-New-Item)
+A how-to tutorial in developing the code for an item found in the game.
+
 ### [Creating a new mini game ➕](https://github.com/blackjack26/micrungeon/wiki/Creating-a-New-Mini-Game)
 A how-to tutorial in developing the code for a mini game to be added to the game.
 
