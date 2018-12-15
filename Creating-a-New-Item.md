@@ -38,7 +38,9 @@ The `config` object passed into the `use()` function has the following attribute
 
 Not all of these have to be used, but they are available for use. More can be added.
 
-## 4. Add Item to `index.js`
+## 4. Add Item Use Logic
+
+## 5. Add Item to `index.js`
 In the `src/entity/items/index.js` file, import your new class and then add it to the export object at the bottom. This provides easy access to all items.
 
 ```es6
@@ -54,7 +56,7 @@ export {
 };
 ```
 
-## 5. Make Item Drop in Battle
+## 6. Make Item Drop in Battle
 If the item will be dropped after defeating an enemy, add it to the `BattleDrop.js` class.
 
 ```es6
