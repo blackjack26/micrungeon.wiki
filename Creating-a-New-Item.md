@@ -24,3 +24,12 @@ export default class BugSpray extends Item {
   }
 }
 ```
+
+The `config` object passed into the `use()` function has the following attributes:
+- `config.player` - The player in the game
+- `config.scene` - The current scene
+- `config.battle` - The current battle taking place
+
+Not all of these have to be used, but they are available for use. More can be added.
+
+## 2. 
