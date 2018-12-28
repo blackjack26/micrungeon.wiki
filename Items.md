@@ -14,6 +14,7 @@ This type of item can only be used during combat but does not affect how a mini 
 | Name | Discovery | Chance | Description |
 |:---- |:--- |:---:|:--- |
 | Crowd Pleaser | Battle Drop | 5% | Player attack is multiplied by the number of enemies still alive. Only effective for 1 battle. | \
+| Fog Machine | Item Room | 5% | A fog fills the room and enemy attacks have a chance to miss. Cooldown: 2 battles. | \
 
 ## Mini Game Items
 These items are used before or during a mini game. They can affect the way the game is played and depending on the mini game, can make the game harder or easier.
