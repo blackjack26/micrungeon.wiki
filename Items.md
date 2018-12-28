@@ -33,3 +33,4 @@ These items are always on and have some sort of effect on the player's actions t
 | Name | Discovery | Chance | Description |
 |:---- |:--- |:---:|:--- |
 | Vorpal Sword | Item Room | 8% | 5% chance that winning a microgame will instantly kill a non-boss enemy. Graphically. | \
+| Ice Crystal | Item Room | 10% | 15% chance that attacking an enemy will freeze them for 1-3 turns, preventing them from attacking. |
